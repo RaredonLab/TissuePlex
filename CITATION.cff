@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use TissuePlex, please cite it using the metadata below."
+type: software
+title: "TissuePlex: an interactive viewer for cell-cell communication in spatial transcriptomics"
+version: 1.0.1
+authors:
+  - given-names: Micha Sam Brickman
+    family-names: Raredon
+    affiliation: "Department of Anesthesiology, Yale School of Medicine"
+  - given-names: Nuoya
+    family-names: Wang
+    affiliation: "Department of Anesthesiology, Yale School of Medicine"
+abstract: >-
+  TissuePlex is an interactive browser-based viewer for spatial
+  transcriptomics that places cell-cell communication on the tissue image. It
+  reads NICHESv2 output alongside Xenium, Visium, Visium HD, MERSCOPE, CosMx
+  and seqFISH data, and shows which cells are signaling, to whom, through which
+  ligand-receptor mechanisms, and where.
+keywords:
+  - spatial transcriptomics
+  - cell-cell communication
+  - visualization
+  - ligand-receptor
+license: AGPL-3.0-only
+repository-code: "https://github.com/RaredonLab/TissuePlex"
+url: "https://raredonlab.github.io/TissuePlex/"
